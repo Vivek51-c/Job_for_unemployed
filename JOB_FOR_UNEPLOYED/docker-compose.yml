@@ -1,0 +1,11 @@
+version: '3.8'
+
+services:
+  opportune-jobmate:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    container_name: opportune-jobmate-app
+    ports:
+      - "8501:8501"
+    restart: unless-stopped
